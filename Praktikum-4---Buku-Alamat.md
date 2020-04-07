@@ -60,9 +60,11 @@ Pada praktikum kali ini, kami ditugaskan untuk membuat project baru dengan nama 
 ![21](https://user-images.githubusercontent.com/62319995/78632425-2e5fa080-78c9-11ea-9c0c-951ef9d2aa8e.JPG)
 
 * Pop Up Detail Alamat
+
 ![22](https://user-images.githubusercontent.com/62319995/78632437-36b7db80-78c9-11ea-9d8d-2bbfda52ce39.JPG)
 ![23](https://user-images.githubusercontent.com/62319995/78632438-37e90880-78c9-11ea-8254-7fb00b433692.JPG)
 
 * Pop Up Hapus Data
+
 ![22](https://user-images.githubusercontent.com/62319995/78632437-36b7db80-78c9-11ea-9d8d-2bbfda52ce39.JPG)
 ![24](https://user-images.githubusercontent.com/62319995/78632433-34ee1800-78c9-11ea-8a0d-3ae535766caa.JPG)
